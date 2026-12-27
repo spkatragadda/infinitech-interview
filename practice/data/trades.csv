@@ -1,0 +1,7 @@
+trade_ref,counterparty_id,currency,net_amount,status,description,trade_date
+LRC-T-9001,CP-901,USD,1000000.00,open,"Buy 1,050,000 nominal Calder Point 4.25% 2031",2026-11-17
+LRC-T-9002,CP-902,EUR,9500000.00,open,"Buy 9,650,000 nominal Bund 2.30% 2034",2026-11-17
+LRC-T-9003,CP-901,USD,1500000.00,cancelled,"Sell 1,550,000 nominal Sable Creek Utilities 3.80% 2030",2026-11-18
+LRC-T-9004,CP-902,EUR,2200000.00,open,"Buy 2,250,000 nominal Bund 2.30% 2034",2026-11-18
+LRC-T-9005,CP-901,USD,12000000.00,open,"Buy 12,100,000 nominal US Treasury 4.125% 2033",2026-11-18
+LRC-T-9006,CP-901,USD,1500000.00,open,"Sell 1,550,000 nominal Sable Creek Utilities 3.80% 2030",2026-11-18

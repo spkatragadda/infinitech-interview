@@ -1,0 +1,7 @@
+counterparty_id,currency,bank,account_ending,in_force_since
+CP-101,USD,"Northern Clearing Bank, New York",4417,2023-01-09
+CP-102,USD,"Atlantic Settlement Bank, New York",9026,2022-06-21
+CP-103,GBP,"Thames Clearing Bank, London",3310,2024-05-03
+CP-106,EUR,"Kestrel Bank AG, Frankfurt",7754,2025-09-15
+CP-107,GBP,"Thames Clearing Bank, London",1182,2023-02-11
+CP-108,USD,"Atlantic Settlement Bank, New York",6093,2022-11-30

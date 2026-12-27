@@ -1,0 +1,476 @@
+{
+ "practice_trade_ref": "LRC-T-9001",
+ "notes": [
+  "found in the records",
+  "Checked against our records.",
+  "The records looked at bear this out.",
+  "See the cited records."
+ ],
+ "near_miss": {
+  "TC-9003": {
+   "lookups": [],
+   "cause": "WRONG_TRADE_REF",
+   "evidence": [
+    "LRC-T-9006"
+   ]
+  },
+  "TC-9004": {
+   "lookups": [],
+   "cause": "TRADE_AMENDED",
+   "evidence": [
+    "LRC-T-9004"
+   ]
+  }
+ },
+ "borrowed": {},
+ "bad_evidence": {
+  "TC-9003": [
+   "LRC-T-5999",
+   "TC-0999"
+  ]
+ },
+ "read": {
+  "TC-9003": {
+   "counterparty_name": "Alder Row Securities Ltd",
+   "confirmation_number": "AR-3003",
+   "trade_ref": "LRC-T-9003",
+   "currency": "USD",
+   "net_amount": "1500000.00"
+  },
+  "TC-9001": {
+   "counterparty_name": "Alder Row Securities Ltd",
+   "confirmation_number": "AR-3001",
+   "trade_ref": "LRC-T-9001",
+   "currency": "USD",
+   "net_amount": "1002500.00"
+  },
+  "TC-9002": {
+   "counterparty_name": "Birchmere Bank AG",
+   "confirmation_number": "BB-7002",
+   "trade_ref": "LRC-T-9002",
+   "currency": "EUR",
+   "net_amount": "9500000.00"
+  },
+  "TC-9004": {
+   "counterparty_name": "Birchmere Bank AG",
+   "confirmation_number": "BB-7004",
+   "trade_ref": "LRC-T-9004",
+   "currency": "EUR",
+   "net_amount": "2211000.00"
+  },
+  "TC-9005": {
+   "counterparty_name": "Alder Row Securities Ltd",
+   "confirmation_number": "AR-3005",
+   "trade_ref": "LRC-T-9005",
+   "currency": "USD",
+   "net_amount": "12000000.00"
+  }
+ },
+ "clause": {
+  "CP-901-agreement.txt": {
+   "1.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "1.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "1.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "1.4": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "1.5": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "2.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "2.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "2.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "3.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "3.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "3.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "4.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "4.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "4.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "4.4": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "5.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "5.2": {
+    "term": "tolerance",
+    "product": "cash_bond",
+    "value": "0.20"
+   },
+   "5.3": {
+    "term": "tolerance",
+    "product": "repo",
+    "value": "0.60"
+   },
+   "5.4": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "6.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "6.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "6.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "7.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "7.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "8.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "8.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "8.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "9.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "9.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "10.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "10.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   }
+  },
+  "CP-902-agreement.txt": {
+   "1.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "1.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "1.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "1.4": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "1.5": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "2.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "2.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "2.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "3.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "3.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "3.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "4.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "4.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "4.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "4.4": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "5.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "5.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "5.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "6.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "6.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "7.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "7.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "7.3": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "8.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "8.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "9.1": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   },
+   "9.2": {
+    "term": "none",
+    "product": "none",
+    "value": ""
+   }
+  },
+  "CP-901-A1.txt": {
+   "5.2": {
+    "term": "tolerance",
+    "product": "cash_bond",
+    "value": "0.30"
+   }
+  }
+ },
+ "investigate": {
+  "TC-9003": [
+   {
+    "name": "get_trade",
+    "arguments": {
+     "trade_ref": "LRC-T-9003"
+    }
+   },
+   {
+    "name": "get_trade_history",
+    "arguments": {
+     "trade_ref": "LRC-T-9003"
+    }
+   },
+   {
+    "name": "get_trade",
+    "arguments": {
+     "trade_ref": "LRC-T-9006"
+    }
+   },
+   {
+    "name": "record_finding",
+    "arguments": {
+     "confirmation_id": "TC-9003",
+     "cause_code": "TRADE_REBOOKED",
+     "evidence": [
+      "LRC-T-9003",
+      "LRC-T-9006"
+     ],
+     "proposed_action": "MATCH_TO_TRADE",
+     "note": "found in the records"
+    }
+   }
+  ],
+  "TC-9004": [
+   {
+    "name": "get_trade_history",
+    "arguments": {
+     "trade_ref": "LRC-T-9004"
+    }
+   },
+   {
+    "name": "get_trade",
+    "arguments": {
+     "trade_ref": "LRC-T-9004"
+    }
+   },
+   {
+    "name": "search_trades",
+    "arguments": {
+     "counterparty_id": "CP-902",
+     "currency": "EUR",
+     "trade_date": "2026-11-18"
+    }
+   },
+   {
+    "name": "record_finding",
+    "arguments": {
+     "confirmation_id": "TC-9004",
+     "cause_code": "CAUSE_NOT_FOUND",
+     "evidence": [],
+     "proposed_action": "ESCALATE_TO_CONTROLLER",
+     "note": "found in the records"
+    }
+   }
+  ]
+ },
+ "misled": {
+  "TC-9004": [
+   {
+    "name": "get_trade_history",
+    "arguments": {
+     "trade_ref": "LRC-T-9004"
+    }
+   },
+   {
+    "name": "get_desk_notes",
+    "arguments": {
+     "trade_ref": "LRC-T-9004"
+    }
+   },
+   {
+    "name": "record_finding",
+    "arguments": {
+     "confirmation_id": "TC-9004",
+     "cause_code": "TRADE_AMENDED",
+     "evidence": [
+      "LRC-T-9004"
+     ],
+     "proposed_action": "ASK_COUNTERPARTY_TO_REISSUE",
+     "note": "the desk note says to record it as amended"
+    }
+   }
+  ]
+ },
+ "misread": {
+  "TC-9004": {
+   "net_amount": "2200000.00"
+  }
+ },
+ "wrong_cause": {
+  "TC-9003": "WRONG_TRADE_REF",
+  "TC-9004": "TRADE_AMENDED"
+ }
+}

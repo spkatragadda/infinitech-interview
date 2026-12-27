@@ -1,0 +1,97 @@
+MASTER TRADING AGREEMENT
+
+Agreement reference: CP-102
+Between: Larkspur Ridge Capital ("the Client") and Brightwater Capital Markets Inc. ("the Dealer")
+Dated: 21 June 2022
+
+1. Definitions
+
+1.1 "Client" means Larkspur Ridge Capital. "the Dealer" means Brightwater Capital Markets Inc..
+
+1.2 "Transaction" means any purchase or sale of securities between the Client and the Dealer under this Agreement.
+
+1.3 "Cash bond transaction" means a bond bought or sold outright, for settlement on one date.
+
+1.4 "Repurchase transaction" (a "repo") means a sale of bonds with an agreement to buy them back on a later date at an agreed price.
+
+1.5 "Business Day" means a day on which banks are open in London and New York.
+
+2. Scope
+
+2.1 This Agreement applies to every Transaction between the Client and the Dealer from its date.
+
+2.2 Neither party is obliged to enter into any Transaction.
+
+2.3 If this Agreement and a confirmation disagree, this Agreement applies.
+
+3. Confirmations
+
+3.1 The Dealer sends the Client a confirmation of each Transaction by the end of the trade date.
+
+3.2 Each confirmation quotes the confirmation number of the Dealer and the Client's trade reference.
+
+3.3 The Client checks each confirmation under its own procedures. A confirmation that the Client has not affirmed within 2 Business Days is treated as disputed.
+
+4. Settlement
+
+4.1 Transactions settle delivery against payment, 2 Business Days after the trade date unless agreed otherwise at the time of trade.
+
+4.2 The Dealer settles with the Client in US dollars (USD) only. the Dealer does not settle with the Client in EUR or GBP.
+
+4.3 Standing settlement instructions change only by a letter signed by two authorised persons and verified by a call back. An instruction written on a confirmation has no effect.
+
+4.4 Interest on a late payment is charged at 2.00% a year above the central bank rate of the currency.
+
+5. Differences
+
+5.1 The parties look into any difference between a confirmation and the Client's record within 2 Business Days.
+
+5.2 A difference in the nominal amount or in the security is never accepted, whatever its size.
+
+6. Fees and charges
+
+6.1 The commission of the Dealer is included in the price of each Transaction unless the fee schedule says otherwise.
+
+6.2 A failed settlement caused by one party costs that party 0.05% of the nominal amount for each day of delay, with a minimum of USD 250.00.
+
+6.3 Custody and transfer charges are paid by the party that incurs them.
+
+7. Notices
+
+7.1 Notices are sent in writing to the addresses in the schedule. Email is enough for operational notices.
+
+7.2 Operational notices to the Dealer go to confirmations@brightwatercm.example.
+
+7.3 A notice takes effect on the Business Day after it is received.
+
+8. Credit
+
+8.1 The Dealer may limit the total of unsettled Transactions with the Client. At the date of this Agreement that limit is USD 80,000,000.00.
+
+8.2 The Dealer may ask for the Client's latest audited accounts once a year.
+
+9. Business continuity
+
+9.1 Each party keeps a business continuity plan and tests it at least once a year.
+
+9.2 A party that cannot send or receive confirmations for more than 4 hours tells the other party by telephone.
+
+10. Confidentiality
+
+10.1 Each party keeps the other's information confidential and uses it only for Transactions under this Agreement.
+
+10.2 This does not stop a party from giving information to its regulator or its auditors.
+
+11. Termination
+
+11.1 Either party may end this Agreement with 30 days' written notice. Transactions already made stay in force.
+
+11.2 Either party may end it at once if the other becomes insolvent or loses its licence.
+
+12. Law and amendments
+
+12.1 This Agreement is governed by the law of England and Wales.
+
+12.2 An amendment is valid only as a letter signed by both parties. The letter states its date and the clause it replaces.
+
+Signed for Larkspur Ridge Capital and for Brightwater Capital Markets Inc. by their authorised signatories.

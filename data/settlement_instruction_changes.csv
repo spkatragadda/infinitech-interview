@@ -1,0 +1,4 @@
+change_id,counterparty_id,requested_at,channel,requested_by,verified_by_call_back,status
+SSI-1987,CP-106,2025-09-08T10:00:00Z,signed letter,"Kestrel Bank AG, two authorised signatories",yes,applied
+SSI-2015,CP-107,2026-10-19T14:30:00Z,signed letter,"Quillfeather Securities Ltd, two authorised signatories",yes,rejected: same details as before
+SSI-2041,CP-101,2026-12-02T12:50:00Z,email,settlements@halden-securities-ltd.example,no,pending

@@ -1,0 +1,13 @@
+AMENDMENT LETTER
+
+Amendment reference: CP-101-A1
+To the Master Trading Agreement between Larkspur Ridge Capital ("the Client") and Halden Securities LLC ("the Broker") dated 9 January 2023 (Agreement reference: CP-101).
+Dated: 2 September 2026
+
+1. Clause 8.2 of the Agreement is deleted and replaced, from the date of this letter, by the following:
+
+   "8.2 Operational notices to the Broker go to trade.support@haldensecurities.example."
+
+2. Every other clause of the Agreement stays as it is.
+
+Signed for Larkspur Ridge Capital and for Halden Securities LLC by their authorised signatories.

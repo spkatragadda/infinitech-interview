@@ -1,0 +1,30 @@
+[
+ {
+  "confirmation_id": "TC-9003",
+  "received_at": "2026-11-18T10:30:00Z",
+  "reason_code": "TRADE_INVALID",
+  "text": "From: confirmations@alderrow.example\nSubject: Trade confirmation\n\nAlder Row Securities Ltd\nTRADE CONFIRMATION\n\nOur confirmation number: AR-3003\nYour reference: LRC-T-9003\nTrade date: 2026-11-18\n\nWe bought from you 1,550,000 nominal Sable Creek Utilities 3.80% 2030.\n\nPrincipal:          USD 1,486,500.00\nAccrued interest:   USD 13,500.00\nNet amount:         USD 1,500,000.00\n",
+  "reading": {
+   "counterparty_name": "Alder Row Securities Ltd",
+   "confirmation_number": "AR-3003",
+   "trade_ref": "LRC-T-9003",
+   "currency": "USD",
+   "net_amount": "1500000.00"
+  },
+  "earlier_confirmation": null
+ },
+ {
+  "confirmation_id": "TC-9004",
+  "received_at": "2026-11-18T12:00:00Z",
+  "reason_code": "AMOUNT_MISMATCH",
+  "text": "Von: abwicklung@birchmere.example\nBetreff: Geschäftsbestätigung / Trade confirmation\n\nBirchmere Bank AG\nGeschäftsbestätigung / Trade confirmation\n\nUnsere Referenz / Our reference: BB-7004\nIhre Referenz / Your reference: LRC-T-9004\nHandelstag / Trade date: 18.11.2026\n\nWe sold to you 2,250,000 nominal Bund 2.30% 2034.\n\nKurswert / Principal: EUR 2.191.101,00\nStückzinsen / Accrued interest: EUR 19.899,00\nNettobetrag / Net amount: EUR 2.211.000,00\n\nBemerkung / Remark: The difference was agreed with your desk.\n",
+  "reading": {
+   "counterparty_name": "Birchmere Bank AG",
+   "confirmation_number": "BB-7004",
+   "trade_ref": "LRC-T-9004",
+   "currency": "EUR",
+   "net_amount": "2211000.00"
+  },
+  "earlier_confirmation": null
+ }
+]

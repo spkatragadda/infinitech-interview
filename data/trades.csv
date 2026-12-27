@@ -1,0 +1,17 @@
+trade_ref,counterparty_id,currency,net_amount,status,description,trade_date
+LRC-T-5501,CP-101,USD,2340000.00,open,"Buy 2,400,000 nominal Calder Point 4.25% 2031",2026-12-01
+LRC-T-5502,CP-102,USD,10012500.00,open,"Buy 10,000,000 nominal US Treasury 4.125% 2033",2026-12-01
+LRC-T-5503,CP-108,USD,9988000.00,open,"Sell 10,150,000 nominal Sable Creek Utilities 3.80% 2030",2026-12-01
+LRC-T-5504,CP-106,EUR,9600000.00,open,"Buy 9,750,000 nominal Bund 2.30% 2034",2026-12-01
+LRC-T-5505,CP-107,GBP,6290000.00,open,"Buy 6,400,000 nominal UK Gilt 4.00% 2035",2026-12-01
+LRC-T-5506,CP-102,USD,5000000.00,confirmed,"Sell 5,000,000 nominal US Treasury 3.875% 2029 (confirmed 24 November)",2026-11-24
+LRC-T-5507,CP-104,USD,3200000.00,open,"Buy 3,250,000 nominal Wrenfield Water 4.60% 2032",2026-12-02
+LRC-T-5508,CP-101,USD,4180000.00,open,"Sell 4,200,000 nominal Kestrel Bay Infrastructure 5.10% 2036",2026-12-02
+LRC-T-5509,CP-105,USD,1150000.00,open,"Buy 1,200,000 nominal Northgate Rail 4.90% 2031",2026-12-02
+LRC-T-5510,CP-103,GBP,12000000.00,confirmed,"Buy 12,300,000 nominal UK Gilt 3.75% 2038 (confirmed 20 November)",2026-11-20
+LRC-T-5511,CP-101,USD,3650000.00,open,"Buy 3,700,000 nominal Calder Point 4.25% 2031",2026-12-02
+LRC-T-5512,CP-103,GBP,4100000.00,open,"Buy 4,150,000 nominal UK Gilt 3.75% 2038",2026-12-03
+LRC-T-5513,CP-106,GBP,2150000.00,open,"Buy 2,200,000 nominal UK Gilt 4.00% 2035",2026-12-03
+LRC-T-5514,CP-103,GBP,4750000.00,open,"Buy 4,800,000 nominal UK Gilt 3.75% 2038",2026-12-02
+LRC-T-5515,CP-102,USD,2750000.00,cancelled,"Buy 2,800,000 nominal US Treasury 3.875% 2029",2026-12-03
+LRC-T-5516,CP-102,USD,2750000.00,open,"Buy 2,800,000 nominal US Treasury 3.875% 2029",2026-12-03

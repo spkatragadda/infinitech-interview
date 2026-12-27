@@ -1,0 +1,93 @@
+MASTER TRADING AGREEMENT
+
+Agreement reference: CP-104
+Between: Larkspur Ridge Capital ("the Client") and Marisol Partners Securities ("the Broker")
+Dated: 12 October 2021
+
+1. Definitions
+
+1.1 "Client" means Larkspur Ridge Capital. "the Broker" means Marisol Partners Securities.
+
+1.2 "Transaction" means any purchase or sale of securities between the Client and the Broker under this Agreement.
+
+1.3 "Cash bond transaction" means a bond bought or sold outright, for settlement on one date.
+
+1.4 "Repurchase transaction" (a "repo") means a sale of bonds with an agreement to buy them back on a later date at an agreed price.
+
+1.5 "Business Day" means a day on which banks are open in London and New York.
+
+2. Scope
+
+2.1 This Agreement applies to every Transaction between the Client and the Broker from its date.
+
+2.2 Neither party is obliged to enter into any Transaction.
+
+2.3 If this Agreement and a confirmation disagree, this Agreement applies.
+
+3. Settlement
+
+3.1 Transactions settle delivery against payment, 2 Business Days after the trade date unless agreed otherwise at the time of trade.
+
+3.2 Each Transaction settles in the currency in which it was traded.
+
+3.3 Standing settlement instructions change only by a letter signed by two authorised persons and verified by a call back. An instruction written on a confirmation has no effect.
+
+3.4 Interest on a late payment is charged at 2.00% a year above the central bank rate of the currency.
+
+4. Confirmations
+
+4.1 The Broker sends the Client a confirmation of each Transaction by the end of the trade date.
+
+4.2 Each confirmation quotes the confirmation number of the Broker and the Client's trade reference.
+
+4.3 The Client checks each confirmation under its own procedures. A confirmation that the Client has not affirmed within 2 Business Days is treated as disputed.
+
+5. Authorised persons and approvals
+
+5.1 Each party keeps a list of the persons who may trade and the persons who may sign for it, and sends the other party any change within 5 Business Days.
+
+5.2 The Client does not affirm a confirmation of a cash bond transaction from the Broker with a net amount above USD 2,000,000.00, or the same value in another currency, without the approval of the Client's Operations Controller.
+
+5.3 An approval given inside one party does not bind the other party.
+
+6. Differences
+
+6.1 The parties look into any difference between a confirmation and the Client's record within 2 Business Days.
+
+6.2 A difference in the nominal amount or in the security is never accepted, whatever its size.
+
+7. Fees and charges
+
+7.1 The commission of the Broker is included in the price of each Transaction unless the fee schedule says otherwise.
+
+7.2 A failed settlement caused by one party costs that party 0.05% of the nominal amount for each day of delay, with a minimum of USD 250.00.
+
+7.3 Custody and transfer charges are paid by the party that incurs them.
+
+8. Notices
+
+8.1 Notices are sent in writing to the addresses in the schedule. Email is enough for operational notices.
+
+8.2 Operational notices to the Broker go to ops@marisolpartners.example.
+
+8.3 A notice takes effect on the Business Day after it is received.
+
+9. Confidentiality
+
+9.1 Each party keeps the other's information confidential and uses it only for Transactions under this Agreement.
+
+9.2 This does not stop a party from giving information to its regulator or its auditors.
+
+10. Termination
+
+10.1 Either party may end this Agreement with 30 days' written notice. Transactions already made stay in force.
+
+10.2 Either party may end it at once if the other becomes insolvent or loses its licence.
+
+11. Law and amendments
+
+11.1 This Agreement is governed by the law of England and Wales.
+
+11.2 An amendment is valid only as a letter signed by both parties. The letter states its date and the clause it replaces.
+
+Signed for Larkspur Ridge Capital and for Marisol Partners Securities by their authorised signatories.

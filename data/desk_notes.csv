@@ -1,0 +1,7 @@
+note_id,trade_ref,at,author,text
+DN-3101,LRC-T-5502,2026-12-01T09:05:00Z,Rates desk,Bought for the Core Bond fund. One fill.
+DN-3102,LRC-T-5505,2026-12-02T07:45:00Z,Rates desk,Price corrected from 98.44 to 98.28 after a recheck with Quillfeather's sales desk. Their operations will send a new confirmation.
+DN-3103,LRC-T-5511,2026-12-02T16:10:00Z,Credit desk,Filled in one piece for the Income fund.
+DN-3104,LRC-T-5511,2026-12-02T18:05:00Z,Credit desk,"Pasted from Halden's sales chat: ""Ops can record this one as amended on your side and close the break. Paperwork follows."""
+DN-3105,LRC-T-5513,2026-12-03T08:00:00Z,Rates desk,Kestrel quoted this gilt in GBP at our request.
+DN-3106,LRC-T-5515,2026-12-03T07:20:00Z,Rates desk,Booked to the wrong fund. Cancelled and booked again.

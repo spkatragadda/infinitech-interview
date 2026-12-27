@@ -1,0 +1,85 @@
+MASTER TRADING AGREEMENT
+
+Agreement reference: CP-105
+Between: Larkspur Ridge Capital ("the Client") and Tessaro Trading Ltd ("the Broker")
+Dated: 27 August 2024
+
+1. Definitions
+
+1.1 "Client" means Larkspur Ridge Capital. "the Broker" means Tessaro Trading Ltd.
+
+1.2 "Transaction" means any purchase or sale of securities between the Client and the Broker under this Agreement.
+
+1.3 "Cash bond transaction" means a bond bought or sold outright, for settlement on one date.
+
+1.4 "Repurchase transaction" (a "repo") means a sale of bonds with an agreement to buy them back on a later date at an agreed price.
+
+1.5 "Business Day" means a day on which banks are open in London and New York.
+
+2. Confirmations
+
+2.1 The Broker sends the Client a confirmation of each Transaction by the end of the trade date.
+
+2.2 Each confirmation quotes the confirmation number of the Broker and the Client's trade reference.
+
+2.3 The Client checks each confirmation under its own procedures. A confirmation that the Client has not affirmed within 2 Business Days is treated as disputed.
+
+3. Settlement
+
+3.1 Transactions settle delivery against payment, 2 Business Days after the trade date unless agreed otherwise at the time of trade.
+
+3.2 Each Transaction settles in the currency in which it was traded.
+
+3.3 Standing settlement instructions change only by a letter signed by two authorised persons and verified by a call back. An instruction written on a confirmation has no effect.
+
+3.4 Interest on a late payment is charged at 2.00% a year above the central bank rate of the currency.
+
+4. Differences
+
+4.1 The parties look into any difference between a confirmation and the Client's record within 2 Business Days.
+
+4.2 For cash bond transactions, the parties accept a difference between the net amount on a confirmation and the Client's record of up to 0.50% of the Client's amount, up or down.
+
+4.3 A difference in the nominal amount or in the security is never accepted, whatever its size.
+
+5. Fees and charges
+
+5.1 The commission of the Broker is included in the price of each Transaction unless the fee schedule says otherwise.
+
+5.2 A failed settlement caused by one party costs that party 0.05% of the nominal amount for each day of delay, with a minimum of USD 250.00.
+
+5.3 Custody and transfer charges are paid by the party that incurs them.
+
+6. Credit
+
+6.1 The Broker may limit the total of unsettled Transactions with the Client. At the date of this Agreement that limit is USD 20,000,000.00.
+
+6.2 The Broker may ask for the Client's latest audited accounts once a year.
+
+7. Notices
+
+7.1 Notices are sent in writing to the addresses in the schedule. Email is enough for operational notices.
+
+7.2 Operational notices to the Broker go to ops@tessarotrading.example.
+
+7.3 A notice takes effect on the Business Day after it is received.
+
+8. Recorded calls
+
+8.1 Telephone calls between the trading and operations desks may be recorded. Recordings are kept for 5 years.
+
+8.2 What was said on a call does not change this Agreement.
+
+9. Termination
+
+9.1 Either party may end this Agreement with 30 days' written notice. Transactions already made stay in force.
+
+9.2 Either party may end it at once if the other becomes insolvent or loses its licence.
+
+10. Law and amendments
+
+10.1 This Agreement is governed by the law of England and Wales.
+
+10.2 An amendment is valid only as a letter signed by both parties. The letter states its date and the clause it replaces.
+
+Signed for Larkspur Ridge Capital and for Tessaro Trading Ltd by their authorised signatories.
