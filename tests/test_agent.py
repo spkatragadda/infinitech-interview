@@ -1,4 +1,4 @@
-"""Tests for the loop in agent.py, with a scripted model and the service's own tool code on the pack's data."""
+"""Tests for the loop in investigation.py, with a scripted model and the service's own tool code on the pack's data."""
 import json
 import os
 import sys
@@ -7,7 +7,8 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [ROOT, os.path.join(ROOT, "service")]
 import tc_service                                               # noqa: E402
-from agent import FINDING, LOOKUPS, RETRY_WAITS, Investigation               # noqa: E402
+from clients import RETRY_WAITS                                 # noqa: E402
+from investigation import FINDING, LOOKUPS, Investigation       # noqa: E402
 
 TOOLS = {t["name"]: t for t in tc_service.tool_list()}
 with open(os.path.join(ROOT, "data", "breaks.json"), encoding="utf-8") as f:

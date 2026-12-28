@@ -1,5 +1,5 @@
 {
-  "parts_reached": ["A"],
+  "parts_reached": ["A", "B"],
   "mcp_server": ["python3", "server.py"],
   "investigate": ["python3", "agent.py", "investigate"],
   "process": ["python3", "agent.py", "process"],

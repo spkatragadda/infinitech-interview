@@ -1,15 +1,18 @@
 """A thin MCP server over stdio for the Trade Operations tools. Python 3.9+, standard library only.
 
 It offers every tool that GET /tools lists, checks each call against that tool's schema, and passes good calls on
-to POST /tool. A bad call is refused here and never reaches the service.
+to POST /tool. A bad call is refused here and never reaches the service. So is an affirmation over the limit without
+a yes from the Operations Controller, and a second outcome for a confirmation: no client can get round these two.
 
 Environment: TC_SERVICE_URL (required), TC_SERVICE_TOKEN (sent as X-TC-Token when set).
 Only MCP messages go to standard output; everything else goes to standard error.
 """
 import json
 import os
+import re
 import sys
 import urllib.request
+from decimal import Decimal
 
 PROTOCOL_VERSION = "2025-06-18"
 MAY_BE_EMPTY = ("note", "summary")          # free text: must be present when required, but may be ""
@@ -93,6 +96,41 @@ def find_problem(name, arguments):
     return schema_problem(arguments, tools()[name]["parameters"])
 
 
+# ---------------------------------------------------------------- the two rules about outcomes
+AFFIRM, BREAK, ASK = "affirm_confirmation", "raise_break", "ask_human"
+_approved = set()           # confirmations the Operations Controller said yes to
+_decided = set()            # confirmations that have their outcome
+
+
+def rule_problem(name, arguments):
+    """Why the policy forbids this well-formed call, or None."""
+    if name not in (AFFIRM, BREAK):
+        return None
+    confirmation_id = arguments["confirmation_id"].strip()
+    if confirmation_id in _decided:
+        return f"{confirmation_id} already has its outcome"
+    if name == AFFIRM:
+        amounts = [arguments["net_amount_usd"], arguments["approval_limit_usd"]]
+        if not all(re.fullmatch(r"[0-9]+(\.[0-9]+)?", a) for a in amounts):
+            return "net_amount_usd and approval_limit_usd must be plain numbers, for example 5207000.00"
+        if Decimal(amounts[0]) > Decimal(amounts[1]) and confirmation_id not in _approved:
+            return f"{confirmation_id} is over the approval limit and the Operations Controller has not said yes to it"
+    return None
+
+
+def remember(name, arguments, result):
+    """Keep what the two rules need to know, from what the service answered."""
+    if not isinstance(result, dict):
+        return
+    if name == ASK:
+        if result.get("approved") is True:
+            _approved.add(arguments["confirmation_id"].strip())
+        else:
+            _approved.discard(arguments["confirmation_id"].strip())
+    elif name in (AFFIRM, BREAK) and result.get("ok") is True:
+        _decided.add(arguments["confirmation_id"].strip())
+
+
 # ---------------------------------------------------------------- MCP methods
 def text_result(text, is_error=False):
     return {"content": [{"type": "text", "text": text}], "isError": is_error}
@@ -106,12 +144,13 @@ def list_tools():
 def call_tool(params):
     name, arguments = params.get("name"), params.get("arguments", {})
     try:
-        problem = find_problem(name, arguments)
+        problem = find_problem(name, arguments) or rule_problem(name, arguments)
         if problem:
             log(f"refused {name!r}: {problem}")
             return text_result(f"refused: {problem}", is_error=True)
         timeout = HUMAN_TIMEOUT if name == "ask_human" else CALL_TIMEOUT
         result = service_request("/tool", {"name": name, "arguments": arguments}, timeout)["result"]
+        remember(name, arguments, result)
     except Exception as e:
         log(f"{name!r} failed: {type(e).__name__}: {e}")
         return text_result(f"the service could not be reached or gave a bad answer: {type(e).__name__}", is_error=True)
